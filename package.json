@@ -62,10 +62,10 @@
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "0.18.5",
-    "@biomejs/biome": "2.6.8",
-    "@bufbuild/buf": "1.75.0",
+    "@biomejs/biome": "2.6.10",
+    "@bufbuild/buf": "1.76.0",
     "@bufbuild/protoc-gen-es": "2.17.0",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "esbuild": "0.28.2",
     "publint": "0.3.25",
     "tsx": "4.23.15",
